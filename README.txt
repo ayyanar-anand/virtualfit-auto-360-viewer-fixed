@@ -1,0 +1,1 @@
+VirtualFit Auto 360 Viewer - fixed deployment package\n\n1. Upload index.html to a GitHub repository root.\n2. Import the repository into Vercel.\n3. Framework Preset: Other. Build Command: leave empty.\n4. Output Directory: .\n5. Deploy.\n\nThree.js is loaded from cdnjs, so users need internet access.\n
